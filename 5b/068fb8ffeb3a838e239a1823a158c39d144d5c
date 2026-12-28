@@ -1,0 +1,41 @@
+server/pkg/agent/antigravity_tools_test.go
+  s_a8850f4191b6c7::t_e82e1d0fa57ebe 289-335
+apps/docs/content/docs/tasks.mdx
+  s_a8850f4191b6c7::t_a3fa4534fc63f6 83-84
+apps/docs/content/docs/tasks.ko.mdx
+  s_a8850f4191b6c7::t_a3fa4534fc63f6 83-84
+apps/docs/content/docs/tasks.pt-BR.mdx
+  s_a8850f4191b6c7::t_a3fa4534fc63f6 83-84
+apps/docs/content/docs/tasks.ja.mdx
+  s_a8850f4191b6c7::t_a3fa4534fc63f6 83-84
+apps/docs/content/docs/tasks.zh.mdx
+  s_a8850f4191b6c7::t_a3fa4534fc63f6 83-84
+apps/docs/content/docs/tasks.fr.mdx
+  s_a8850f4191b6c7::t_a3fa4534fc63f6 83-84
+server/pkg/agent/antigravity.go
+  s_a8850f4191b6c7::t_65a550637e0ae5 126,150-152
+  s_a8850f4191b6c7::t_bddc83c338f21b 153
+apps/docs/content/docs/tasks.zh-Hant.mdx
+  s_a8850f4191b6c7::t_a3fa4534fc63f6 83-84
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "5b068fb8ffeb3a838e239a1823a158c39d144d5c",
+  "prompts": {},
+  "sessions": {
+    "s_a8850f4191b6c7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a215dc-a369-7642-bb27-9b42f367152e",
+        "model": "auto/gpt-6.2-sol"
+      },
+      "human_author": "空弦 <chao.yc@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_65a550637e0ae5": 9,
+    "t_a3fa4534fc63f6": 9,
+    "t_e82e1d0fa57ebe": 9
+  }
+}
