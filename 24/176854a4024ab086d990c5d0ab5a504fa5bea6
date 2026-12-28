@@ -1,0 +1,36 @@
+server/pkg/agent/antigravity_tools_test.go
+  s_a8850f4191b6c7::t_a9cc85d5008b20 334-335
+apps/docs/content/docs/tasks.pt-BR.mdx
+  s_a8850f4191b6c7::t_a9cc85d5008b20 83
+apps/docs/content/docs/tasks.fr.mdx
+  s_a8850f4191b6c7::t_a9cc85d5008b20 83
+apps/docs/content/docs/tasks.ja.mdx
+  s_a8850f4191b6c7::t_a9cc85d5008b20 83
+apps/docs/content/docs/tasks.zh.mdx
+  s_a8850f4191b6c7::t_a9cc85d5008b20 83
+apps/docs/content/docs/tasks.ko.mdx
+  s_a8850f4191b6c7::t_a9cc85d5008b20 83
+apps/docs/content/docs/tasks.mdx
+  s_a8850f4191b6c7::t_a9cc85d5008b20 83
+apps/docs/content/docs/tasks.zh-Hant.mdx
+  s_a8850f4191b6c7::t_a9cc85d5008b20 83
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "24176854a4024ab086d990c5d0ab5a504fa5bea6",
+  "prompts": {},
+  "sessions": {
+    "s_a8850f4191b6c7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a215dc-a369-7642-bb27-9b42f367152e",
+        "model": "auto/gpt-6.2-sol"
+      },
+      "human_author": "空弦 <chao.yc@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_a9cc85d5008b20": 14
+  }
+}
